@@ -1,0 +1,11 @@
+name: first-workflow
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-22.04
+    steps:
+      - run: echo "test"
+  deploy:
+    runs-on: ubuntu-22.04
+    steps:
+      - run: echo "deployed"
